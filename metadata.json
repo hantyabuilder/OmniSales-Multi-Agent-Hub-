@@ -1,0 +1,6 @@
+{
+  "name": "OmniSales Multi-Agent Hub",
+  "description": "Simulasi layanan pelanggan dan penjualan otomatis berbasis Multi-Agent AI dengan Triage Router, Consultative Sales, Billing & Transaction, serta Customer Support & Retention.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
